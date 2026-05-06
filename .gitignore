@@ -1,0 +1,49 @@
+# Environment variables (contains API keys - NEVER commit)
+.env
+
+
+
+.claude/
+
+.uv-cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Intermediate results (can be regenerated)
+*_results.json
+*_metrics.json
+testing_pdf_results.json
+classification_results.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.egg-info/

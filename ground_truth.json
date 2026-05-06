@@ -1,0 +1,79 @@
+{
+  "note": "Ground truth transcribed directly from PDF images. All non-standard spellings and grammatical errors preserved exactly as written.",
+  "pages": [
+    {
+      "page": 1,
+      "metadata": {
+        "school": "PS179",
+        "student": "Tadeo",
+        "class": "class 5-5/2",
+        "date": "Deceber 15 2025",
+        "title": "The light"
+      },
+      "text": "At 7.00am Tadeo woke up then he went to make coffee then Tadeo saw a shadow he got scard he scrymd AAA A! then it was his sister his sister siad,\" why are you drinking coffee, it to early Tadeo siad well I wokeup early and not you siad Tadeo 13 hours later it was 8.00 the his family weats to sleep but Tadeo got scard he got his iPad and was watching youtube the out of the window bright ligt then baam the house brok he then his family wokeup they hid there self int the bed then Tade went outside it was a ship it had 30 sec of a bomp Tadeo ran told his family they got out on time the end.",
+      "words": [
+        "PS179", "Tadeo", "class", "5-5/2", "Deceber", "15", "2025",
+        "The", "light",
+        "At", "7.00am", "Tadeo", "woke", "up", "then", "he", "went", "to", "make", "coffee",
+        "then", "Tadeo", "saw", "a", "shadow", "he", "got", "scard", "he", "scrymd", "AAA", "A",
+        "then", "it", "was", "his", "sister", "his", "sister", "siad", "why", "are", "you",
+        "drinking", "coffee", "it", "to", "early", "Tadeo", "siad", "well", "I", "wokeup", "early",
+        "and", "not", "you", "siad", "Tadeo", "13", "hours", "later",
+        "it", "was", "8.00", "the", "his", "family", "weats", "to", "sleep", "but", "Tadeo", "got", "scard",
+        "he", "got", "his", "iPad", "and", "was", "watching", "youtube",
+        "the", "out", "of", "the", "window", "bright", "ligt", "then", "baam", "the", "house", "brok",
+        "he", "then", "his", "family", "wokeup", "they", "hid", "there", "self", "int", "the", "bed",
+        "then", "Tade", "went", "outside", "it", "was", "a", "ship",
+        "it", "had", "30", "sec", "of", "a", "bomp", "Tadeo", "ran", "told", "his", "family",
+        "they", "got", "out", "on", "time", "the", "end"
+      ]
+    },
+    {
+      "page": 2,
+      "metadata": {
+        "title": "In the future I want"
+      },
+      "text": "In the future I want to becom a bus drive because I want to be rin. To learn how to drive you have to take a text to drive I going to buy a computer and a game. Then I go Home to how to drive. I going to be 35 bus and I going to be a kind bus drive.",
+      "words": [
+        "In", "the", "future", "I", "want",
+        "to", "becom", "a", "bus", "drive",
+        "because", "I", "want", "to", "be", "rin",
+        "To", "learn", "how", "to", "drive",
+        "you", "have", "to", "take", "a", "text",
+        "to", "drive", "I", "going", "to", "buy", "a",
+        "computer", "and", "a", "game",
+        "Then", "I", "go", "Home", "to", "how", "to", "drive",
+        "I", "going", "to", "be", "35", "bus",
+        "and", "I", "going", "to", "be", "a", "kind", "bus", "drive"
+      ]
+    },
+    {
+      "page": 3,
+      "note": "Page 3 is the same content as Page 1 (different photo angle)",
+      "metadata": {
+        "school": "PS179",
+        "student": "Tadeo",
+        "class": "class 5-5/2",
+        "date": "Deceber 15 2025",
+        "title": "The light"
+      },
+      "text": "At 7.00am Tadeo woke up then he went to make coffee then Tadeo saw a shadow he got scard he scrymd AAA A! then it was his sister his sister siad,\" why are you drinking coffee, it to early Tadeo siad well I wokeup early and not you siad Tadeo 13 hours later it was 8.00 the his family weats to sleep but Tadeo got scard he got his iPad and was watching youtube the out of the window bright ligt then baam the house brok he then his family wokeup they hid there self int the bed then Tade went outside it was a ship it had 30 sec of a bomp Tadeo ran told his family they got out on time the end.",
+      "words": [
+        "PS179", "Tadeo", "class", "5-5/2", "Deceber", "15", "2025",
+        "The", "light",
+        "At", "7.00am", "Tadeo", "woke", "up", "then", "he", "went", "to", "make", "coffee",
+        "then", "Tadeo", "saw", "a", "shadow", "he", "got", "scard", "he", "scrymd", "AAA", "A",
+        "then", "it", "was", "his", "sister", "his", "sister", "siad", "why", "are", "you",
+        "drinking", "coffee", "it", "to", "early", "Tadeo", "siad", "well", "I", "wokeup", "early",
+        "and", "not", "you", "siad", "Tadeo", "13", "hours", "later",
+        "it", "was", "8.00", "the", "his", "family", "weats", "to", "sleep", "but", "Tadeo", "got", "scard",
+        "he", "got", "his", "iPad", "and", "was", "watching", "youtube",
+        "the", "out", "of", "the", "window", "bright", "ligt", "then", "baam", "the", "house", "brok",
+        "he", "then", "his", "family", "wokeup", "they", "hid", "there", "self", "int", "the", "bed",
+        "then", "Tade", "went", "outside", "it", "was", "a", "ship",
+        "it", "had", "30", "sec", "of", "a", "bomp", "Tadeo", "ran", "told", "his", "family",
+        "they", "got", "out", "on", "time", "the", "end"
+      ]
+    }
+  ]
+}
